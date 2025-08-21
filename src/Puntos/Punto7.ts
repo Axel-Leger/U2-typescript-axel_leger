@@ -3,11 +3,12 @@
 // [make]".
 
 class Car {
-    make: string = "auto"
+    make: string = "marcaUtorandom"
 
     drive(){
         console.log(`Driving a [${this.make}]`);
     }
 }
 
-export = Car
+export =  Car
+

@@ -1,1 +1,1 @@
-{"version":3,"file":"Punto9.js","sourceRoot":"","sources":["../../src/Puntos/Punto9.ts"],"names":[],"mappings":""}
+{"version":3,"file":"Punto9.js","sourceRoot":"","sources":["../../src/Puntos/Punto9.ts"],"names":[],"mappings":";AAAA,gEAAgE;AAChE,4DAA4D;AAG5D,MAAM,IAAI;IACE,IAAI,CAAS;IAErB,YAAY,IAAY;QACpB,IAAI,CAAC,IAAI,GAAG,IAAI,CAAC;IACrB,CAAC;IAED,KAAK;QACD,OAAO,CAAC,GAAG,CAAC,cAAc,IAAI,CAAC,IAAI,GAAG,CAAC,CAAC;IAC5C,CAAC;IAED,OAAO;QACH,OAAO,IAAI,CAAC,IAAI,CAAC;IACrB,CAAC;CACJ;AAED,iBAAS,IAAI,CAAA"}

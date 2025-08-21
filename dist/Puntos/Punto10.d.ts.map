@@ -1,1 +1,1 @@
-{"version":3,"file":"Punto10.d.ts","sourceRoot":"","sources":["../../src/Puntos/Punto10.ts"],"names":[],"mappings":""}
+{"version":3,"file":"Punto10.d.ts","sourceRoot":"","sources":["../../src/Puntos/Punto10.ts"],"names":[],"mappings":"AAAA,OAAO,IAAI,GAAG,QAAQ,UAAU,CAAC,CAAC;AAElC,cAAM,WAAY,SAAQ,IAAI;IAC1B,WAAW,EAAE,MAAM,CAAC;gBAER,IAAI,EAAE,MAAM,EAAE,WAAW,EAAE,MAAM;IAK7C,MAAM;CAGT;AAGD,SAAS,WAAW,CAAA"}

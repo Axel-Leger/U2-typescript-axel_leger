@@ -2,7 +2,6 @@
 // Luego, declara una variable name de tipo string y asígnale un valor.
 
 // no me dejo poner variable name por su una palabra reservada
-
 let namePerson:string = "Axel";
 let age:number = 20
 

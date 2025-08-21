@@ -1,1 +1,1 @@
-{"version":3,"file":"Punto7.js","sourceRoot":"","sources":["../../src/Puntos/Punto7.ts"],"names":[],"mappings":""}
+{"version":3,"file":"Punto7.js","sourceRoot":"","sources":["../../src/Puntos/Punto7.ts"],"names":[],"mappings":";AAAA,qFAAqF;AACrF,+EAA+E;AAC/E,WAAW;AAEX,MAAM,GAAG;IACL,IAAI,GAAW,gBAAgB,CAAA;IAE/B,KAAK;QACD,OAAO,CAAC,GAAG,CAAC,cAAc,IAAI,CAAC,IAAI,GAAG,CAAC,CAAC;IAC5C,CAAC;CACJ;AAED,iBAAU,GAAG,CAAA"}
